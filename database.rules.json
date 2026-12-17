@@ -1,0 +1,1 @@
+{"rules":{".read":false,".write":false,"shopping":{".read":"auth != null && auth.uid === 'REPLACE_WITH_UID'",".write":"auth != null && auth.uid === 'REPLACE_WITH_UID'"}}}
