@@ -1,5 +1,5 @@
 window.FIREBASE_CONFIG = {
-  apiKey: "AIzaSyC-LDszUhirshzFnannm28RhMrraV_xSLY",
+  apiKey: "AIzaSyC-lDszUhirshzFnannm28RhMrraV_xSLY",
   authDomain: "new-year-shopping.firebaseapp.com",
   databaseURL: "https://new-year-shopping-default-rtdb.europe-west1.firebasedatabase.app",
   projectId: "new-year-shopping",
